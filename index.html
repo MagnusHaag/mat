@@ -1,0 +1,40 @@
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Random Lunch Picker</title>
+</head>
+<body>
+  <h1>Dagens lunchförslag</h1>
+  <button onclick="pickLunch()">Slumpa meny</button>
+  <p id="kolhydrat"></p>
+  <p id="protein"></p>
+  <p id="gronsak"></p>
+
+  <script>
+    const kolhydrat = [
+      "Kokt potatis", "Ugnsbakade potatisklyftor", "Pommes frites",
+      "Potatisgratäng", "Spaghetti", "Penne pasta", "Cous-cous",
+      "Bulgur", "Potatiskroketter", "Hasselbackspotatis"
+    ];
+    const protein = [
+      "Råbiff", "Varmkorv", "Qournbiff", "Sojafärs",
+      "Falukorv", "Wallenbergare", "Seitan", "Torskfilé",
+      "Varmrökt lax", "Oomph!"
+    ];
+    const gronsak = [
+      "Rivna morötter", "Isbergssallad", "Tomater", "Ruccola",
+      "Gurkstavar", "Ärter och majs", "Rödbetssallad", "Paprika",
+      "Picklad rödlök", "Banan"
+    ];
+
+    function pickLunch() {
+      const pick1 = kolhydrat[Math.floor(Math.random() * kolhydrat.length)];
+      const pick2 = protein[Math.floor(Math.random() * protein.length)];
+      const pick3 = gronsak[Math.floor(Math.random() * gronsak.length)];
+      document.getElementById("kolhydrat").textContent = "Dagens kolhydrat: " + pick1;
+      document.getElementById("protein").textContent = "Dagens protein: " + pick2;
+      document.getElementById("gronsak").textContent = "Dagens grönsak: " + pick3;
+    }
+  </script>
+</body>
+</html>
