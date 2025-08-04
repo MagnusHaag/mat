@@ -9,6 +9,7 @@
   <p id="kolhydrat"></p>
   <p id="protein"></p>
   <p id="gronsak"></p>
+  <p id="sas"></p>
 
   <script>
     const kolhydrat = [
@@ -26,14 +27,21 @@
       "Gurkstavar", "Ärter och majs", "Rödbetssallad", "Paprika",
       "Picklad rödlök", "Banan"
     ];
-
+   const sas = [
+      "Rödvinssås", "Bearnaise", "Bechamelle", "Gräddfil",
+      "Hummus", "Tsatsiki", "Brunsås", "Pesto",
+      "Hollandaise", "Diskvatten"
+    ];
     function pickLunch() {
       const pick1 = kolhydrat[Math.floor(Math.random() * kolhydrat.length)];
       const pick2 = protein[Math.floor(Math.random() * protein.length)];
       const pick3 = gronsak[Math.floor(Math.random() * gronsak.length)];
+      const pick4 = sas[Math.floor(Math.random() * sas.length)];
+
       document.getElementById("kolhydrat").textContent = "Dagens kolhydrat: " + pick1;
       document.getElementById("protein").textContent = "Dagens protein: " + pick2;
       document.getElementById("gronsak").textContent = "Dagens grönsak: " + pick3;
+      document.getElementById("sas").textContent = "Dagens sås: " + pick4;
     }
   </script>
 </body>
